@@ -10,7 +10,7 @@
   },
   "require": {
     "php": ">=8.1",
-    "drupal/core": "^10.2",
+    "drupal/core": "^11.3",
     "guzzlehttp/guzzle": "^7.0"
   },
   "require-dev": {
